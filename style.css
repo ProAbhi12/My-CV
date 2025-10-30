@@ -1,0 +1,43 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.profile-picture {
+  width: 150px;
+  height: 150px;
+  border: 3px solid black;
+  /* border: 50%;  */
+}
+
+table {
+  width: 90%;
+  border-collapse: collapse;
+  margin-top: 2px;
+}
+
+th,
+td {
+  border: 1px solid black;
+  padding: 8px 10px;
+}
+
+.job-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+#skills table {
+  width: 30%;
+  margin: 10px auto;
+}
+
+.references-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.reference {
+  width: 48%;
+}
